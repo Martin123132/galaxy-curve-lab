@@ -1,0 +1,11 @@
+{
+  "name": "galaxy-curve-lab-browser-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test smoke.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}
